@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toshith | CSE Core Portfolio</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Glows & 3D Canvas -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">TOSHITH.DEV</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Core Stack</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        3rd Year CSE Core Undergraduate
+      </div>
+      <h1>
+        Hi, I'm <span class="gradient-text">Toshith</span>.<br />
+        Engineering scalable software &amp; intelligent systems.
+      </h1>
+      <p>
+        Computer Science &amp; Engineering student passionate about Data Structures, Full-Stack Architecture, Operating Systems, and building high-performance digital products.
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="#contact" class="btn btn-glass">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- Core Skills Section -->
+    <section id="skills">
+      <div class="section-header">
+        <span>Technical Arsenal</span>
+        <h2>CSE Core &amp; Development Stack</h2>
+      </div>
+      <div class="skills-wrap">
+        <div class="skill-item">C / C++ (DSA &amp; STL)</div>
+        <div class="skill-item">Python</div>
+        <div class="skill-item">Java</div>
+        <div class="skill-item">JavaScript / TypeScript</div>
+        <div class="skill-item">React &amp; Next.js</div>
+        <div class="skill-item">Node.js &amp; Express</div>
+        <div class="skill-item">SQL &amp; MongoDB</div>
+        <div class="skill-item">Operating Systems</div>
+        <div class="skill-item">Computer Networks</div>
+        <div class="skill-item">DBMS</div>
+        <div class="skill-item">Git &amp; Linux</div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="section-header">
+        <span>Featured Work</span>
+        <h2>Engineering Projects</h2>
+      </div>
+      <div class="grid-3">
+        <!-- Project 1 -->
+        <article class="tilt-card">
+          <div class="card-content">
+            <span class="card-tag">Systems &amp; Algorithms</span>
+            <h3>Distributed Task Scheduler</h3>
+            <p>
+              A multi-threaded job scheduling engine built with priority queues and worker pools to optimize CPU utilization and fault recovery.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-pill">C++</span>
+              <span class="tech-pill">Multithreading</span>
+              <span class="tech-pill">Sockets</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="tilt-card">
+          <div class="card-content">
+            <span class="card-tag">Full-Stack Web</span>
+            <h3>CodeArena Judge</h3>
+            <p>
+              Real-time online code execution platform featuring sandboxed containers, live leaderboards, and automated test-case evaluation.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Docker</span>
+              <span class="tech-pill">PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="tilt-card">
+          <div class="card-content">
+            <span class="card-tag">AI &amp; Vision</span>
+            <h3>Neural Campus Navigator</h3>
+            <p>
+              Graph-based shortest path finder paired with computer vision landmarks for real-time indoor university navigation.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">OpenCV</span>
+              <span class="tech-pill">Dijkstra / A*</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="contact-box">
+        <h2>Open for Internships &amp; Collaborations</h2>
+        <p>
+          Currently in my 3rd year of B.Tech CSE Core and looking for Software Engineering internship opportunities.
+        </p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="mailto:toshith@example.com" class="btn btn-primary">Email Me</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-glass">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-glass">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Toshith &bull; Built with 3D WebGL &amp; Modern CSS</p>
+  </footer>
+
+  <!-- Three.js CDN & Custom Script -->
+  <script src="https://cloudflare.com"></script>
+  <script src="script.js"></script>
+</body>
+</html>
